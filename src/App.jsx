@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import FeaturedDishes from './components/FeaturedDishes';
 import MenuSection from './components/MenuSection';
 import AboutSection from './components/AboutSection';
 import ReviewsSection from './components/ReviewsSection';
@@ -43,6 +44,7 @@ export default function App() {
       <Navbar cartCount={cartCount} onOpenCart={() => setCartOpen(true)} />
       <main>
         <Hero />
+        <FeaturedDishes cart={cart} onAdd={handleAdd} onUpdateQty={handleUpdateQty} />
         <MenuSection cart={cart} onAdd={handleAdd} onUpdateQty={handleUpdateQty} />
         <AboutSection />
         <ReviewsSection />
