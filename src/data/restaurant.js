@@ -3,9 +3,9 @@
 export const restaurant = {
   name: 'Spice Garden',
   tagline: 'Multi-Cuisine Family Restaurant',
-  heroHeading: 'Authentic Flavours, Served With Warmth',
+  heroHeading: 'A Taste of Luxury, A World of Flavours',
   heroSubtitle:
-    'From sizzling North Indian curries and wok-tossed Chinese classics to wood-fired Continental favourites — crafted fresh every day for families and friends.',
+    'Indulge in exquisite cuisines, exceptional quality and a dining experience worth remembering.',
   phone: '+91 98765 43210',
   email: 'reservations@spicegarden.in',
   address: '24 Heritage Plaza, MG Road, Civil Lines',
